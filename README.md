@@ -1,5 +1,5 @@
-# Designer-Profissional
-para estudos
+# Primeiro contato
+Usado para familiarização do aplicativo e início dos estudos.
 
-# Tecnologias
-<> HTML 5 
+# Relatos
+estou tendo dificuldades por nunca ter visto antes , mas estou gostando.
